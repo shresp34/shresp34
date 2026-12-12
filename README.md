@@ -1,16 +1,69 @@
-## Hi there 👋
+Hi, I’m Shrestha Paul 👋
 
-<!--
-**shresp34/shresp34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering (AI & ML) Student
+💻 Aspiring Software Engineer | AI/ML & Backend Development Enthusiast
 
-Here are some ideas to get you started:
+I’m a computer science student interested in building practical software solutions by combining backend engineering, artificial intelligence, and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new technologies, solving problems, collaborating on projects, and turning ideas into working applications.
+
+🚀 Areas of Interest
+
+* Backend Development
+* Artificial Intelligence & Machine Learning
+* Software Engineering
+* Data Structures & Algorithms
+* Full-Stack Application Development
+
+🛠️ Technologies & Tools
+
+Languages
+
+* Java
+* Python
+* JavaScript
+* TypeScript
+* C
+
+Backend & Development
+
+* Node.js
+* Express.js
+* FastAPI
+* Next.js
+* React
+
+AI & Machine Learning
+
+* Scikit-learn
+* XGBoost
+* TensorFlow (Learning)
+
+Databases & Tools
+
+* MongoDB
+* PostgreSQL
+* Supabase
+* Git & GitHub
+
+📌 Featured Projects
+
+* FraudShield AI – Credit card fraud detection using machine learning.
+* MyWatchlist – Movie discovery and watchlist application.
+* RailCast – AI-powered railway-related project developed as a team project.
+
+🌱 Currently Learning
+
+* Data Structures & Algorithms
+* Backend System Development
+* Machine Learning & AI Engineering
+* Building scalable applications
+
+🤝 Let’s Connect
+
+* LinkedIn: https://www.linkedin.com/in/shrestha-paul-13742a411
+* GitHub: https://github.com/shresp34
+
+⸻
+
+⭐ Always learning, building, and improving.
